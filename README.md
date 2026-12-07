@@ -5,7 +5,7 @@ A personal archive of solutions and notes for Capture The Flag (CTF) challenges,
 ## Structure
 
 * **`01-*` – `15-*`**: Standalone CrackMe and reverse engineering challenges.
-* **`16-phoenix*`**: solution walkthroughs
+* **`phoenix*`**: solution walkthroughs
 
 ## Disclaimer
 
