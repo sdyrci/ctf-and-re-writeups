@@ -4,9 +4,9 @@
 
 **Taking binaries apart to understand how they really work.**
 
-![GDB](https://img.shields.io/badge/GDB-Debugging-A42E2B?style=for-the-badge)
-![radare2](https://img.shields.io/badge/radare2-Disassembly-2B2B2B?style=for-the-badge)
-![Focus](https://img.shields.io/badge/Focus-Reverse_Engineering-1F6FEB?style=for-the-badge)
+<picture><img alt="GDB" src="https://img.shields.io/badge/GDB-Debugging-A42E2B?style=for-the-badge"></picture>
+<picture><img alt="radare2" src="https://img.shields.io/badge/radare2-Disassembly-2B2B2B?style=for-the-badge"></picture>
+<picture><img alt="Focus" src="https://img.shields.io/badge/Focus-Reverse_Engineering-1F6FEB?style=for-the-badge"></picture>
 
 </div>
 
